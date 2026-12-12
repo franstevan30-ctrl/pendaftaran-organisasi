@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendaftaran Anggota HIMA Informatika</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <strong>HIMA Informatika</strong>
+  <button id="btnMenu" aria-expanded="false">Menu</button>
+  <nav id="menu"><a href="#profil">Profil</a><a href="#kegiatan">Kegiatan</a><a href="#daftar">Daftar</a><a href="#data">Data</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Pendaftaran anggota baru HIMA Informatika</h1>
+    <p>Belajar, berkarya, dan berorganisasi bersama.</p>
+    <a class="tombol" href="#daftar">Daftar sekarang</a>
+  </section>
+  <section id="profil">
+    <h2>Profil organisasi</h2>
+    <p>HIMA Informatika adalah wadah mahasiswa Informatika untuk mengembangkan kemampuan akademik, kepemimpinan, dan kerja sama.</p>
+    <h2>Tujuan</h2>
+    <ul><li>Mengembangkan kemampuan teknologi anggota.</li><li>Melatih kepemimpinan dan kerja tim.</li><li>Menyalurkan aspirasi mahasiswa.</li></ul>
+  </section>
+  <section id="kegiatan">
+    <h2>Kegiatan</h2>
+    <div class="grid">
+      <article><h3>Kelas koding</h3><p>Belajar pemrograman web setiap Sabtu.</p></article>
+      <article><h3>Seminar teknologi</h3><p>Diskusi bersama praktisi setiap semester.</p></article>
+      <article><h3>Bakti sosial</h3><p>Pelatihan komputer untuk masyarakat.</p></article>
+    </div>
+  </section>
+  <section id="daftar">
+    <h2>Formulir pendaftaran</h2>
+    <p>Semua kolom wajib diisi.</p>
+    <form id="formDaftar" novalidate>
+      <label>Nama lengkap<input id="nama" autocomplete="name"><small></small></label>
+      <label>NIM<input id="nim" inputmode="numeric"><small></small></label>
+      <label>Email<input id="email" type="email" placeholder="nama@mail.com"><small></small></label>
+      <label>Program studi<select id="prodi"><option value="">Pilih program studi</option><option>Informatika</option><option>Sistem Informasi</option><option>Teknologi Informasi</option></select><small></small></label>
+      <label class="penuh">Alasan bergabung<textarea id="alasan" rows="4"></textarea><small></small></label>
+      <button type="submit" class="tombol penuh">Daftar</button>
+    </form>
+    <p id="notif" role="status"></p>
+  </section>
+  <section id="data">
+    <h2>Data pendaftar</h2>
+    <p>Data tersimpan hanya di browser perangkat ini.</p>
+    <div class="gulir"><table><thead><tr><th>Nama</th><th>NIM</th><th>Email</th><th>Prodi</th><th>Alasan</th><th>Aksi</th></tr></thead><tbody id="isiTabel"></tbody></table></div>
+    <button id="btnCsv" class="tombol">Unduh CSV</button>
+  </section>
+</main>
+<footer>© 2026 HIMA Informatika</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
